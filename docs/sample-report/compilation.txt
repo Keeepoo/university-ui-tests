@@ -1,0 +1,30 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< ru.university:ui-tests >-----------------------
+[INFO] Building ui-tests 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ ui-tests ---
+[INFO] skip non existing resourceDirectory /Users/a1111/Documents/Codex/2026-12-27/new-chat/outputs/university-ui-tests/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ ui-tests ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ ui-tests ---
+[INFO] Copying 4 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ ui-tests ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 9 source files with javac [debug release 11] to target/test-classes
+[INFO] /Users/a1111/Documents/Codex/2026-12-27/new-chat/outputs/university-ui-tests/src/test/java/ru/university/pages/mobile/WikipediaPage.java: Some input files use or override a deprecated API.
+[INFO] /Users/a1111/Documents/Codex/2026-12-27/new-chat/outputs/university-ui-tests/src/test/java/ru/university/pages/mobile/WikipediaPage.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ ui-tests ---
+[INFO] Tests are skipped.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.146 s
+[INFO] Finished at: 2026-12-27T17:54:57+03:00
+[INFO] ------------------------------------------------------------------------

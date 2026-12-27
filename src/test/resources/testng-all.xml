@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="University UI tests - all" verbose="1"><test name="all"><classes><class name="ru.university.tests.web.CatalogTest"/><class name="ru.university.tests.mobile.WikipediaTest"/></classes></test></suite>

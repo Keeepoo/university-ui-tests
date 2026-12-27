@@ -1,0 +1,73 @@
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR] ru.university.tests.web.CatalogTest.startBrowser
+[ERROR]   Run 1: CatalogTest>BaseWebTest.startBrowser:19 » SessionNotCreated Could not start a new session. Response code 500. Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause. 
+Host info: host: 'MacBook-Pro-von-1111.local', ip: 'fd31:ff9f:ef4b:0:c20:e83e:427b:a04b%en0'
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '15.7.5', java.version: '25.0.3'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, newSession {capabilities=[Capabilities {browserName: chrome, goog:chromeOptions: {args: [--headless=new, --window-size=1440,1000], binary: /Applications/Google Chrome..., extensions: []}}]}]
+[ERROR]   Run 2: CatalogTest>BaseWebTest.startBrowser:19 » SessionNotCreated Could not start a new session. Response code 500. Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause. 
+Host info: host: 'MacBook-Pro-von-1111.local', ip: 'fd31:ff9f:ef4b:0:c20:e83e:427b:a04b%en0'
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '15.7.5', java.version: '25.0.3'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, newSession {capabilities=[Capabilities {browserName: chrome, goog:chromeOptions: {args: [--headless=new, --window-size=1440,1000], binary: /Applications/Google Chrome..., extensions: []}}]}]
+[ERROR]   Run 3: CatalogTest>BaseWebTest.startBrowser:19 » SessionNotCreated Could not start a new session. Response code 500. Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause. 
+Host info: host: 'MacBook-Pro-von-1111.local', ip: 'fd31:ff9f:ef4b:0:c20:e83e:427b:a04b%en0'
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '15.7.5', java.version: '25.0.3'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, newSession {capabilities=[Capabilities {browserName: chrome, goog:chromeOptions: {args: [--headless=new, --window-size=1440,1000], binary: /Applications/Google Chrome..., extensions: []}}]}]
+[ERROR]   Run 4: CatalogTest>BaseWebTest.startBrowser:19 » SessionNotCreated Could not start a new session. Response code 500. Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause. 
+Host info: host: 'MacBook-Pro-von-1111.local', ip: 'fd31:ff9f:ef4b:0:c20:e83e:427b:a04b%en0'
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '15.7.5', java.version: '25.0.3'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, newSession {capabilities=[Capabilities {browserName: chrome, goog:chromeOptions: {args: [--headless=new, --window-size=1440,1000], binary: /Applications/Google Chrome..., extensions: []}}]}]
+[ERROR]   Run 5: CatalogTest>BaseWebTest.startBrowser:19 » SessionNotCreated Could not start a new session. Response code 500. Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause. 
+Host info: host: 'MacBook-Pro-von-1111.local', ip: 'fd31:ff9f:ef4b:0:c20:e83e:427b:a04b%en0'
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '15.7.5', java.version: '25.0.3'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, newSession {capabilities=[Capabilities {browserName: chrome, goog:chromeOptions: {args: [--headless=new, --window-size=1440,1000], binary: /Applications/Google Chrome..., extensions: []}}]}]
+[ERROR]   Run 6: CatalogTest>BaseWebTest.startBrowser:19 » SessionNotCreated Could not start a new session. Response code 500. Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause. 
+Host info: host: 'MacBook-Pro-von-1111.local', ip: 'fd31:ff9f:ef4b:0:c20:e83e:427b:a04b%en0'
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '15.7.5', java.version: '25.0.3'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, newSession {capabilities=[Capabilities {browserName: chrome, goog:chromeOptions: {args: [--headless=new, --window-size=1440,1000], binary: /Applications/Google Chrome..., extensions: []}}]}]
+[ERROR]   Run 7: CatalogTest>BaseWebTest.startBrowser:19 » SessionNotCreated Could not start a new session. Response code 500. Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause. 
+Host info: host: 'MacBook-Pro-von-1111.local', ip: 'fd31:ff9f:ef4b:0:c20:e83e:427b:a04b%en0'
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '15.7.5', java.version: '25.0.3'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, newSession {capabilities=[Capabilities {browserName: chrome, goog:chromeOptions: {args: [--headless=new, --window-size=1440,1000], binary: /Applications/Google Chrome..., extensions: []}}]}]
+[ERROR]   Run 8: CatalogTest>BaseWebTest.startBrowser:19 » SessionNotCreated Could not start a new session. Response code 500. Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause. 
+Host info: host: 'MacBook-Pro-von-1111.local', ip: 'fd31:ff9f:ef4b:0:c20:e83e:427b:a04b%en0'
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '15.7.5', java.version: '25.0.3'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, newSession {capabilities=[Capabilities {browserName: chrome, goog:chromeOptions: {args: [--headless=new, --window-size=1440,1000], binary: /Applications/Google Chrome..., extensions: []}}]}]
+[INFO] 
+[INFO] 
+[ERROR] Tests run: 9, Failures: 1, Errors: 0, Skipped: 8
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:09 min
+[INFO] Finished at: 2026-12-27T17:54:14+03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.2:test (default-test) on project ui-tests: There are test failures.
+[ERROR] 
+[ERROR] See /Users/a1111/Documents/Codex/2026-12-27/new-chat/outputs/university-ui-tests/target/surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
