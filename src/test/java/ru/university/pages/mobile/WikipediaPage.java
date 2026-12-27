@@ -10,7 +10,7 @@ import java.time.Duration;
 public class WikipediaPage {
     private final AndroidDriver driver;
     private final WebDriverWait wait;
-    private final By search = id("search_container");
+    private final By search = id("search_text_view");
     private final By input = id("search_src_text");
     private final By results = id("view_list_card_item_title");
     public WikipediaPage(AndroidDriver driver) {
