@@ -16,6 +16,7 @@ public class WikipediaPage {
     public WikipediaPage(AndroidDriver driver) {
         this.driver = driver;
         wait = new WebDriverWait(driver, Duration.ofSeconds(Config.number("mobile.timeout")));
+        wait.ignoring(StaleElementReferenceException.class);
     }
     private static By id(String name) { return By.id(Config.get("mobile.appPackage") + ":id/" + name); }
     private final By searchTab = By.xpath("//*[@resource-id='org.wikipedia:id/main_nav_bar']//*[@text='Search']");
@@ -51,8 +52,25 @@ public class WikipediaPage {
         if (driver.findElements(search).isEmpty()) {
             wait.until(ExpectedConditions.elementToBeClickable(searchTab)).click();
         }
-        wait.until(ExpectedConditions.elementToBeClickable(search)).click();
-        wait.until(ExpectedConditions.visibilityOfElementLocated(input)).sendKeys(query);
+        // The first Search visit may show a widget promotion or a navigation tooltip.
+        WebElement searchInput = wait.until(d -> {
+            if (!driver.findElements(text("A Faster way to Search")).isEmpty()) {
+                driver.findElement(AppiumBy.accessibilityId("Close")).click();
+                return null;
+            }
+            if (!driver.findElements(text("Got it")).isEmpty()) {
+                driver.findElement(text("Got it")).click();
+                return null;
+            }
+            for (WebElement field : driver.findElements(input)) {
+                if (field.isDisplayed()) return field;
+            }
+            for (WebElement bar : driver.findElements(search)) {
+                if (bar.isDisplayed() && bar.isEnabled()) { bar.click(); break; }
+            }
+            return null;
+        });
+        searchInput.sendKeys(query);
         wait.until(ExpectedConditions.visibilityOfElementLocated(results));
         return this;
     }
