@@ -84,7 +84,14 @@ public class WikipediaPage {
     }
     public WikipediaPage openResult(String title) {
         wait.until(ExpectedConditions.elementToBeClickable(exactResult(title))).click();
-        wait.until(ExpectedConditions.visibilityOfElementLocated(id("page_web_view")));
+        wait.until(d -> {
+            // A seasonal promotion can cover the first opened article after a reset.
+            if (!driver.findElements(AppiumBy.accessibilityId("Explore your Wikipedia Year in Review")).isEmpty()) {
+                driver.findElement(AppiumBy.accessibilityId("Close")).click();
+                return false;
+            }
+            return driver.findElements(id("page_web_view")).stream().anyMatch(WebElement::isDisplayed);
+        });
         return this;
     }
     public String articleTitle(String expected) {
