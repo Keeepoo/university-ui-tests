@@ -12,7 +12,8 @@ public class WikipediaPage {
     private final WebDriverWait wait;
     private final By search = id("search_text_view");
     private final By input = id("search_src_text");
-    private final By results = id("view_list_card_item_title");
+    private final String resultsRoot = "//*[@resource-id='" + Config.get("mobile.appPackage") + ":id/fragment_search_results']";
+    private final By results = By.xpath(resultsRoot + "//*[@clickable='true']/android.widget.TextView[1]");
     public WikipediaPage(AndroidDriver driver) {
         this.driver = driver;
         wait = new WebDriverWait(driver, Duration.ofSeconds(Config.number("mobile.timeout")));
@@ -76,8 +77,7 @@ public class WikipediaPage {
     }
     private By exactResult(String title) {
         // Test data are fixed English titles without quote characters.
-        return By.xpath("//*[@resource-id='" + Config.get("mobile.appPackage") +
-            ":id/view_list_card_item_title' and @text='" + title + "']");
+        return By.xpath(resultsRoot + "//android.widget.TextView[@text='" + title + "']");
     }
     public String resultTitle(String title) {
         return wait.until(ExpectedConditions.visibilityOfElementLocated(exactResult(title))).getText();
